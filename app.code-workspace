@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "E:/project/app"
+		},
+		{
+			"path": "E:/project/archive2"
+		},
+		{
+			"path": "E:/project/plant-disease-prediction-cnn-deep-leanring-project"
+		}
+	],
+	"settings": {
+		"git.ignoreLimitWarning": true
+	}
+}
